@@ -1,0 +1,8 @@
+obj/
+bin/
+*.o
+*.d
+.qemu.out
+.gdb.in
+.*.log
+Makefile.local
